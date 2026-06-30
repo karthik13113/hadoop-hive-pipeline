@@ -1,0 +1,3 @@
+hadoop.env 
+*.log 
+__pycache__/
